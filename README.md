@@ -19,6 +19,6 @@ Replace or update `lotto_history.csv` using its existing five-column header and 
 
 ## Deploy to AWS Amplify Hosting
 
-Push this project, including the CSV and lockfile, to a Git repository and connect it to an Amplify Hosting app. Amplify detects Next.js and uses the included `amplify.yml` build settings. Choose a build image with Node.js 20.9 or later. Each push to the connected branch triggers a new deployment.
+Push this project, including the CSV and lockfile, to a Git repository and connect it to an Amplify Hosting app. Amplify detects Next.js and uses the included `amplify.yml` build settings. This project uses Next.js 15, which is supported by Amplify Hosting. Choose a build image with Node.js 20.9 or later. Each push to the connected branch triggers a new deployment.
 
 Historical results are not predictions. Verify results against official sources.
